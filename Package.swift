@@ -13,7 +13,7 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "CelloSDK",
-      url: "https://github.com/getcello/cello-ios-sp/releases/download/0.16.1/CelloSDK.xcframework.zip",
-      checksum: "b6ebeb031b8cec4992ee27c620ee7bd89b979cd17218e59c7e4159062994e8c9")
+      url: "https://github.com/getcello/cello-ios-sp/releases/download/0.17.0/CelloSDK.xcframework.zip",
+      checksum: "c0a373f960e056664c0fc99ab0bcb866070959a3ddca095674c08942cef6e3cb")
   ]
 )
